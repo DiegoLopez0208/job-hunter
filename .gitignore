@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+chroma_db/
+app.db
+uploads/
+*.egg-info/
+dist/
+build/
+node_modules/
+.next/
+.pipeline_results/
+.llm_tasks/
+screenshots/
+*.log
+*.pid
